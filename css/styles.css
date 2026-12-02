@@ -116,6 +116,12 @@ figcaption {
     font-size: 0.9em;
 }
 
+/* Home page featured photo: keep it from stretching across the whole page */
+main > figure {
+    max-width: 600px;
+    margin: 1em auto;
+}
+
 .spec-sidebar {
     background-color: #14161a;
     color: #fff;
@@ -190,72 +196,4 @@ input, textarea {
     width: 100%;
     max-width: 30em;
     padding: 0.5em;
-    font-family: inherit;
-}
-
-button {
-    margin-top: 1em;
-    padding: 0.6em 1.5em;
-    background-color: #c1121f;
-    color: #fff;
-    border: 0;
-    border-radius: 6px;
-    font-size: 1em;
-    cursor: pointer;
-}
-
-button:hover {
-    background-color: #8f0d17;
-}
-
-button:focus-visible,
-input:focus-visible,
-textarea:focus-visible {
-    outline: 3px solid #ffbf47;
-    outline-offset: 2px;
-}
-
-/* Footer */
-footer {
-    background-color: #14161a;
-    color: #fff;
-    text-align: center;
-    font-size: 0.85em;
-    padding: 1em;
-    margin-top: 2em;
-}
-
-/* Media Query for Tablet Viewport */
-@media screen and (min-width: 600px) {
-
-    .gallery {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-}
-
-/* Media Query for Desktop Viewport */
-@media screen and (min-width: 960px) {
-
-    main {
-        padding: 1.5em 3%;
-    }
-
-    .garage {
-        flex-direction: row;
-        align-items: flex-start;
-    }
-
-    .build-list {
-        flex: 3;
-    }
-
-    .spec-sidebar {
-        flex: 1;
-    }
-
-    .gallery {
-        grid-template-columns: repeat(3, 1fr);
-    }
-
-}
+    font-family:
